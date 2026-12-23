@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Altura Legal | Estudio jurídico en Chile · Demo</title>
+  <meta name="description" content="Proyecto conceptual de un estudio jurídico chileno. Explora las áreas de práctica y simula una consulta por WhatsApp sin enviar datos.">
+  <meta name="theme-color" content="#0c2931">
+  <meta property="og:title" content="Altura Legal · Estudio jurídico | Demo">
+  <meta property="og:description" content="Diseño y desarrollo de una página de captación de consultas legales en Chile.">
+  <link rel="icon" href="assets/altura.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M3.4 17.3a10 10 0 1 1 3.5 3.4L2 22z"/>
+      <path fill="currentColor" stroke="none" d="M8.6 6.5c.5 0 .7.2.9.7l1 2.2c.2.4 0 .7-.3 1.1l-.7.8c.9 1.8 2.1 2.9 4 3.6l1-1.2c.3-.4.6-.4 1-.2l2.2 1c.4.2.5.4.4.9-.2 1.8-1.7 2.8-3.6 2.4-4.3-1-8.5-5.1-8.4-8.5.1-1.4 1-2.9 2.5-2.8Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#inicio">Ir al contenido</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#inicio"><img src="assets/altura.svg" width="46" height="46" alt="">Altura Legal</a>
+      <nav id="links" aria-label="Principal">
+        <a href="#areas">Áreas de práctica</a>
+        <a href="#estudio">El estudio</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+      <a class="button ink" href="#contacto">Contacto <svg><use href="#arrow"/></svg></a>
+      <button id="menu" aria-label="Menú" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <img class="portrait" src="assets/justicia.jpg" width="1600" height="1280" fetchpriority="high" alt="">
+      <div class="wrap">
+        <div class="kicker">Estudio jurídico · Santiago de Chile</div>
+        <h1>Claridad legal para<br><em>decisiones importantes.</em></h1>
+        <p>Entiende tus opciones antes de actuar. Te orientamos en asuntos familiares, laborales y patrimoniales en Chile.</p>
+        <div class="actions">
+          <button class="button gold" data-contact="hero"><svg><use href="#wa"/></svg>Consultar por WhatsApp</button>
+          <a class="text-link" href="#areas">Explorar servicios <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" class="wrap section">
+      <div class="kicker">Nuestros servicios</div>
+      <h2>Áreas de práctica</h2>
+      <div class="practice">
+        <details>
+          <summary><svg viewBox="0 0 40 40"><circle cx="16" cy="12" r="6"/><path d="M4 33v-4a12 10 0 0 1 24 0v4M26 6a6 6 0 0 1 0 12m4 3q7 2 7 12"/></svg>Derecho de familia</summary>
+          <p>Divorcio, pensión de alimentos, cuidado personal y acuerdos sobre la relación directa y regular con los hijos.</p>
+        </details>
+        <details>
+          <summary><svg viewBox="0 0 40 40"><rect x="3" y="12" width="34" height="22" rx="3"/><path d="M13 12V6h14v6M3 19q17 9 34 0M20 22v5"/></svg>Derecho laboral</summary>
+          <p>Revisión de contratos, despidos, finiquitos y posibles vulneraciones de derechos en el trabajo.</p>
+        </details>
+        <details>
+          <summary><svg viewBox="0 0 40 40"><path d="M20 4v30M9 35h22M5 11l15-3 15 3M9 11 3 24h12L9 11Zm22 0-6 13h12l-6-13ZM3 24q6 9 12 0m10 0q6 9 12 0"/></svg>Derecho civil</summary>
+          <p>Revisión y cumplimiento de contratos, cobro de obligaciones y evaluación de perjuicios.</p>
+        </details>
+        <details>
+          <summary><svg viewBox="0 0 40 40"><path d="M3 18 20 4l17 14M8 15v20h24V15M16 35V23h8v12"/></svg>Derecho inmobiliario</summary>
+          <p>Orientación sobre promesas de compraventa, revisión de títulos, arrendamientos y restitución de inmuebles.</p>
+        </details>
+        <details>
+          <summary><svg viewBox="0 0 40 40"><path d="M20 4 5 10v10q1 10 15 17 14-7 15-17V10Z M13 20l5 5 10-11"/></svg>Derecho penal</summary>
+          <p>Orientación inicial sobre denuncias, citaciones y etapas del proceso penal. Este canal no atiende emergencias.</p>
+        </details>
+        <details>
+          <summary><svg viewBox="0 0 40 40"><path d="M8 4h17l8 8v24H8ZM25 4v9h8M14 18h13M14 24h13M14 30h7"/></svg>Herencias y sucesiones</summary>
+          <p>Revisión de antecedentes para posesión efectiva, testamentos, partición y acuerdos entre herederos.</p>
+        </details>
+      </div>
+      <button class="text-link" data-contact="services">Consultar por un servicio <svg><use href="#arrow"/></svg></button>
+    </section>
+
+    <section id="estudio">
+      <div class="wrap section studio">
+        <img src="assets/biblioteca.jpg" loading="lazy" width="1000" height="960" alt="Biblioteca con volúmenes encuadernados y bustos clásicos">
+        <div>
+          <div class="kicker">El estudio</div>
+          <h2>Primero, entender<br>tu situación.</h2>
+          <p>Una carta de despido, un contrato por firmar o un acuerdo familiar pueden traer dudas muy distintas. En Altura Legal empezamos por escuchar qué necesitas resolver y qué plazos tienes.</p>
+          <p>Antes de iniciar cualquier gestión, revisamos contigo las alternativas, los costos y los pasos que implica cada una.</p>
+          <a class="text-link" href="#proceso">Cómo trabajamos <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="proceso">
+      <div class="kicker">Cómo trabajamos</div>
+      <h2>De la primera pregunta al siguiente paso</h2>
+      <ol>
+        <li><h3>Primer contacto</h3><p>Indica el área de tu consulta por WhatsApp. No envíes documentos ni información confidencial por este medio.</p></li>
+        <li><h3>Evaluación inicial</h3><p>Coordinamos una reunión para revisar los antecedentes y detectar si hay plazos urgentes.</p></li>
+        <li><h3>Propuesta de trabajo</h3><p>Recibes una explicación del alcance y los honorarios. Tú decides si quieres avanzar.</p></li>
+      </ol>
+    </section>
+    <section id="preguntas" class="wrap section faq">
+      <div><div class="kicker">Antes de consultar</div><h2>Preguntas frecuentes</h2></div>
+      <div>
+        <details><summary>¿Cómo solicito una reunión?</summary><p>El primer paso es indicar el tipo de consulta y tu disponibilidad. En este prototipo los botones muestran una simulación y no realizan una reserva.</p></details>
+        <details><summary>¿Puedo consultar desde otra región?</summary><p>La atención inicial se plantea por videollamada desde cualquier región de Chile. Algunas gestiones pueden requerir presencia física.</p></details>
+        <details><summary>¿Cuánto cuesta una asesoría?</summary><p>Depende de la materia y del trabajo necesario. El valor se informa antes de confirmar una reunión o encargar una gestión.</p></details>
+        <details><summary>¿Qué documentos debería preparar?</summary><p>Prepara una cronología breve y reúne contratos, cartas o notificaciones relevantes. No compartas antecedentes privados en esta demo.</p></details>
+        <details><summary>¿Qué hago si tengo un plazo próximo a vencer?</summary><p>Busca asistencia profesional directa cuanto antes. Esta página es una muestra de diseño y no recibe consultas reales.</p></details>
+      </div>
+    </section>
+    <section id="contacto">
+      <div class="wrap section">
+        <div class="kicker">Contacto</div>
+        <h2>Conversemos sobre tu situación.</h2>
+        <button class="button gold" data-contact="footer"><svg><use href="#wa"/></svg>Contactar por WhatsApp</button>
+        <small>Demo de portafolio · No se envían mensajes reales.</small>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><b>Altura Legal</b><small>Estudio ficticio · No constituye asesoría legal.</small></div>
+    <button data-privacy>Privacidad y aviso legal</button>
+    <button data-metrics>Ver métricas de la demo ↗</button>
+  </footer>
+  <button class="floating" data-contact="floating" aria-label="Simular contacto por WhatsApp"><svg><use href="#wa"/></svg></button>
+  <dialog aria-labelledby="title">
+    <button data-close aria-label="Cerrar">×</button>
+    <div id="content"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
